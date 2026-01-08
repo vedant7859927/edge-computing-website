@@ -1,0 +1,12 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  background: #f4f4f4;
+}
+
+.slide {
+  width: 90%;
+  max-width: 400px;
+  display: none;
+  border-radius: 10px;
+}
